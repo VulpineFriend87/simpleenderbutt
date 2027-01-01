@@ -1,6 +1,6 @@
 <a href="https://modrinth.com/plugin/simpleenderbutt"><img alt="Available on Modrinth" height="56" src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/available/modrinth_vector.svg"></a>
-<img alt="Works on Paper 1.18.2+" height="56" src="https://cdn.modrinth.com/data/cached_images/5931d6d8084dca212a8dc704b273a1e24816cec1_0.webp">
-<img alt="Requires Java 17+" height="56" src="https://cdn.modrinth.com/data/cached_images/2596014e45e0eca4bbc29394b38f580c964280de.png">
+<img alt="Works on Paper 1.18.2+" height="56" src="https://m.v87.eu/u/AIB6AM.svg">
+<img alt="Requires Java 17+" height="56" src="https://m.v87.eu/u/ggP6Ta.svg">
 
 **SimpleEnderButt** is a fun lobby plugin that gives players an EnderButt item that, when used, launches them into the air. Fully configurable and perfect for lobby servers.
 
